@@ -115,7 +115,7 @@
 }
 ```
 
-## Log in to an account
+## Login to an account
 
 ### Request
 
@@ -210,7 +210,7 @@ There are two causes:
 }
 ```
 
-## Request to reset the password of a captain account
+## Request to reset the password of an account
 
 ### Request
 
@@ -297,7 +297,7 @@ There are two causes:
 }
 ```
 
-## Confirm to reset the password of a captain account
+## Confirm to reset the password of an account
 
 ### Request
 
