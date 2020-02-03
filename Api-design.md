@@ -403,7 +403,7 @@ There are two causes:
 #### Fetch successfully
 - Status: `200 (OK)`
 - Headers: `Content-Type: application/json; charset=utf-8`
-- Body:
+- Body(example):
 ```json
 {
   "confirmed": true,
@@ -509,7 +509,7 @@ There are two causes:
 - Method: `POST`
 - URL: `/signup/update`
 - Headers: `Content-Type: application/json; charset=utf-8`
-- Body:
+- Body(example):
 ```json
 {
   "confirmed": true,
