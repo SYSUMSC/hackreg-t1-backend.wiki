@@ -123,7 +123,7 @@
 - Method: `POST`
 - URL: `/auth/login`
 - Headers: `Content-Type: application/json; charset=utf-8`
-- Body:
+- Body(example):
 ```json
 {
   "email": "darkyoooooo@gmail.com",
