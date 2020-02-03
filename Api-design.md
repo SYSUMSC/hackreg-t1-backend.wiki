@@ -769,7 +769,7 @@ There are two causes:
 
 #### Invalid cookie (caused by the invalid JWT object inside)
 - Status: `400 (Bad Request)`
-- Headers: `Content-Type:application/json;charset=utf-8`
+- Headers: `Content-Type: application/json; charset=utf-8`
 - Body:
 ```json
 {
