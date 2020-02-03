@@ -52,6 +52,7 @@
 
 - Status: `204 (Empty Response)`
 - Header: `Set-Cookie: [the cookie containing an JWT object]`
+
 #### Account with requested email already exists
 
 - Status: `409 (Conflict)`
@@ -560,6 +561,26 @@ There are two causes:
 #### Update successfully
 - Status: `204 (Empty Response)`
 
+#### The signup has not been on
+- Status: `403 (Forbidden)`
+- Headers: `Content-Type: application/json; charset=utf-8`
+- Body:
+```json
+{
+  "message": "报名尚未开始"
+}
+```
+
+#### The signup has been over
+- Status: `403 (Forbidden)`
+- Headers: `Content-Type: application/json; charset=utf-8`
+- Body:
+```json
+{
+  "message": "报名已经结束，不能再对报名表单做任何修改"
+}
+```
+
 #### The signup form has already been confirmed
 
 - Status: `403 (Forbidden)`
@@ -641,6 +662,26 @@ There are two causes:
 #### Cancel successfully
 - Status: `204 (Empty Response)`
 
+#### The signup has not been on
+- Status: `403 (Forbidden)`
+- Headers: `Content-Type: application/json; charset=utf-8`
+- Body:
+```json
+{
+  "message": "报名尚未开始"
+}
+```
+
+#### The signup has been over
+- Status: `403 (Forbidden)`
+- Headers: `Content-Type: application/json; charset=utf-8`
+- Body:
+```json
+{
+  "message": "报名已经结束，不能再对报名表单做任何修改"
+}
+```
+
 #### Invalid cookie (caused by the invalid JWT object inside)
 - Status: `400 (Bad Request)`
 - Headers: `Content-Type:application/json;charset=utf-8`
@@ -659,6 +700,80 @@ There are two causes:
 ```json
 {
   "message": "访问频率过高，请稍后再试"
+}
+```
+
+#### Internal server errror
+- Status: `500 (Internal Server Error)`
+- Headers: `Content-Type: application/json; charset=utf-8`
+- Body:
+
+```json
+{
+  "message": "服务器内部出错"
+}
+```
+
+# Submit
+
+## Submit the work file (.zip)
+
+### Request
+- Method: `POST`
+- URL: `/submit`
+
+### Response
+
+#### Submit successfully
+- Status: `204 (Empty Response)`
+
+#### The work submitting has not been on
+- Status: `403 (Forbidden)`
+- Headers: `Content-Type: application/json; charset=utf-8`
+- Body:
+```json
+{
+  "message": "作品提交尚未开始"
+}
+```
+
+#### The work submitting has been over
+- Status: `403 (Forbidden)`
+- Headers: `Content-Type: application/json; charset=utf-8`
+- Body:
+```json
+{
+  "message": "作品提交已经截止"
+}
+```
+
+#### The zip file reaches the size limit
+- Status: `400 (Bad Request)`
+- Headers: `Content-Type: application/json; charset=utf-8`
+- Body:
+```json
+{
+  "message": "文件大小超过上限"
+}
+```
+
+#### Invalid request (request body is not a single file)
+- Status: `400 (Bad Request)`
+- Headers: `Content-Type: application/json; charset=utf-8`
+- Body:
+```json
+{
+  "message": "请求无效"
+}
+```
+
+#### Invalid cookie (caused by the invalid JWT object inside)
+- Status: `400 (Bad Request)`
+- Headers: `Content-Type:application/json;charset=utf-8`
+- Body:
+```json
+{
+  "message": "无法识别身份信息或身份信息已过期，请重新登录"
 }
 ```
 
