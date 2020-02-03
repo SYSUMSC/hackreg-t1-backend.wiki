@@ -721,6 +721,8 @@ There are two causes:
 ### Request
 - Method: `POST`
 - URL: `/submit`
+- Headers: `Content-Type: multipart/form-data`
+- Body: [The .zip file]
 
 ### Response
 
