@@ -8,3 +8,6 @@
 * [Fetch the signup form](https://github.com/SYSUMSC/hackreg-t1-backend/wiki/Api-design#fetch-the-signup-form)
 * [Update the signup form](https://github.com/SYSUMSC/hackreg-t1-backend/wiki/Api-design#update-the-signup-form)
 * [Cancel the signup](https://github.com/SYSUMSC/hackreg-t1-backend/wiki/Api-design#cancel-the-signup)
+
+#### Submit
+* [Submit the work file](https://github.com/SYSUMSC/hackreg-t1-backend/wiki/Api-design#submit-the-work-file-zip)
