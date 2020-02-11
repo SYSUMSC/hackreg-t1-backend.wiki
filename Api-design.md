@@ -21,7 +21,18 @@
 - Use `.` to indicate the belonging relationship of two object.
 - Use `[]` to indicate the actual item among an array.
 
+# General
 
+#### Invalid request method or path
+
+- Status: `400 (Bad Request)`
+- Headers: `Content-Type: application/json; charset=utf-8`
+- Body:
+```json
+{
+  "message": "请求的方法或路径无效"
+}
+```
 
 # Auth
 
@@ -104,7 +115,7 @@
 }
 ```
 
-#### Internal server errror
+#### Internal server error
 
 - Status: `500 (Internal Server Error)`
 - Headers: `Content-Type: application/json; charset=utf-8`
@@ -168,7 +179,7 @@
 #### Invalid arguments
 
 - Status: `400 (Bad Request)`
-- Headers: `Content-Type:application/json;charset=utf-8`
+- Headers: `Content-Type:application/json; charset=utf-8`
 - Body:
 ```json
 {
@@ -286,7 +297,7 @@ There are two causes:
 }
 ```
 
-#### Internal server errror
+#### Internal server error
 
 - Status: `500 (Internal Server Error)`
 - Headers: `Content-Type: application/json; charset=utf-8`
@@ -378,7 +389,7 @@ There are two causes:
 }
 ```
 
-#### Internal server errror
+#### Internal server error
 
 - Status: `500 (Internal Server Error)`
 - Headers: `Content-Type: application/json; charset=utf-8`
@@ -492,7 +503,7 @@ There are two causes:
 }
 ```
 
-#### Internal server errror
+#### Internal server error
 - Status: `500 (Internal Server Error)`
 - Headers: `Content-Type: application/json; charset=utf-8`
 - Body:
@@ -581,17 +592,6 @@ There are two causes:
 }
 ```
 
-#### The signup form has already been confirmed
-
-- Status: `403 (Forbidden)`
-- Headers: `Content-Type: application/json; charset=utf-8`
-- Body:
-```json
-{
-  "message": "报名信息已经被确认且不能再修改"
-}
-```
-
 #### Invalid arguments
 - Status: `400 (Bad Request)`
 - Headers: `Content-Type: application/json; charset=utf-8`
@@ -640,70 +640,7 @@ There are two causes:
 }
 ```
 
-#### Internal server errror
-- Status: `500 (Internal Server Error)`
-- Headers: `Content-Type: application/json; charset=utf-8`
-- Body:
-
-```json
-{
-  "message": "服务器内部出错"
-}
-```
-
-## Cancel the signup
-
-### Request
-- Method: `POST`
-- URL: `/form/cancel`
-
-### Response
-
-#### Cancel successfully
-- Status: `204 (Empty Response)`
-
-#### The signup has not been on
-- Status: `403 (Forbidden)`
-- Headers: `Content-Type: application/json; charset=utf-8`
-- Body:
-```json
-{
-  "message": "报名尚未开始"
-}
-```
-
-#### The signup has been over
-- Status: `403 (Forbidden)`
-- Headers: `Content-Type: application/json; charset=utf-8`
-- Body:
-```json
-{
-  "message": "报名已经结束，不能再对报名表单做任何修改"
-}
-```
-
-#### Invalid cookie (caused by the invalid JWT object inside)
-- Status: `400 (Bad Request)`
-- Headers: `Content-Type:application/json;charset=utf-8`
-- Body:
-```json
-{
-  "message": "无法识别身份信息或身份信息已过期，请重新登录"
-}
-```
-
-#### Access too frequent
-- Status: `429 (Too Many Requests)`
-- Headers: `Content-Type: application/json; charset=utf-8`
-- Body:
-
-```json
-{
-  "message": "访问频率过高，请稍后再试"
-}
-```
-
-#### Internal server errror
+#### Internal server error
 - Status: `500 (Internal Server Error)`
 - Headers: `Content-Type: application/json; charset=utf-8`
 - Body:
@@ -779,7 +716,7 @@ There are two causes:
 }
 ```
 
-#### Internal server errror
+#### Internal server error
 - Status: `500 (Internal Server Error)`
 - Headers: `Content-Type: application/json; charset=utf-8`
 - Body:
