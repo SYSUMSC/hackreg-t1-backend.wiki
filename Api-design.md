@@ -1,6 +1,6 @@
 # Convention
 
-### The format of `names` in an error of invalid arguments.
+### The format of `names` in an error of invalid arguments
 
 ### Examples
 ```json
